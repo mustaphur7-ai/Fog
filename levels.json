@@ -1,33 +1,33 @@
 {
   "sample": false,
-  "analyzed_at": "2026-12-22T10:21:56+03:00",
-  "analyzed_at_utc": "2026-12-22T07:21:56+00:00",
+  "analyzed_at": "2026-12-24T10:07:46+03:00",
+  "analyzed_at_utc": "2026-12-24T07:07:46+00:00",
   "spot_source": "PAXGUSDT",
-  "gld_ratio": 10.8241,
-  "gld_spot": 331.29,
-  "xauusd_spot_at_analysis": 3585.92,
-  "atm_iv": 6.8833,
-  "expected_move_1sd": 1554.88,
+  "gld_ratio": 10.9565,
+  "gld_spot": 331.31,
+  "xauusd_spot_at_analysis": 3630.01,
+  "atm_iv": 3.118,
+  "expected_move_1sd": 712.99,
   "call_wall": {
-    "price": 2110.7,
-    "open_interest": 62,
-    "gex": 5027
+    "price": 2158.44,
+    "open_interest": 17,
+    "gex": 994
   },
   "put_wall": {
-    "price": 1677.74,
+    "price": 1698.26,
     "open_interest": 0,
     "gex": 0
   },
-  "gamma_flip": 3406.62,
+  "gamma_flip": 3448.51,
   "resistances": [
     {
-      "price": 5140.8,
-      "score": 11.9,
+      "price": 4343.0,
+      "score": 11.2,
       "open_interest": 0,
       "gex": 0
     },
     {
-      "price": 6695.68,
+      "price": 5055.98,
       "score": 7.5,
       "open_interest": 0,
       "gex": 0
@@ -35,47 +35,41 @@
   ],
   "supports": [
     {
-      "price": 2031.04,
-      "score": 17.2,
+      "price": 2917.02,
+      "score": 13.8,
       "open_interest": 0,
       "gex": 0
     },
     {
-      "price": 476.16,
-      "score": 13.6,
+      "price": 2204.04,
+      "score": 17.2,
       "open_interest": 0,
       "gex": 0
     }
   ],
   "top_gex_strikes": [
     {
-      "price": 2110.7,
-      "net_gex": 5027,
-      "call_oi": 62,
-      "put_oi": 0
-    },
-    {
-      "price": 2132.35,
-      "net_gex": 991,
+      "price": 2158.44,
+      "net_gex": 994,
       "call_oi": 17,
       "put_oi": 0
     },
     {
-      "price": 1677.74,
-      "net_gex": 836,
+      "price": 2728.18,
+      "net_gex": 906,
+      "call_oi": 7,
+      "put_oi": 0
+    },
+    {
+      "price": 1698.26,
+      "net_gex": 838,
       "call_oi": 17,
       "put_oi": 0
     },
     {
-      "price": 2056.58,
-      "net_gex": 808,
+      "price": 2081.74,
+      "net_gex": 811,
       "call_oi": 15,
-      "put_oi": 0
-    },
-    {
-      "price": 2608.61,
-      "net_gex": 170,
-      "call_oi": 4,
       "put_oi": 0
     }
   ],
@@ -84,12 +78,12 @@
   "gex_strikes": [],
   "peak_gex": {
     "front": {
-      "price": 2110.7,
-      "value": 5027
+      "price": 2158.44,
+      "value": 994
     },
     "all": {
-      "price": 2110.7,
-      "value": 5027
+      "price": 2158.44,
+      "value": 994
     }
   },
   "iv_wall_above": {
@@ -98,67 +92,57 @@
   },
   "iv_wall_below": {
     "front": {
-      "price": 2110.7,
-      "value": 1229
+      "price": 2158.44,
+      "value": 317
     },
     "all": {
-      "price": 2110.7,
-      "value": 1229
+      "price": 2158.44,
+      "value": 317
     }
   },
   "top_front": [
     {
       "rank": 1,
-      "price": 2110.7,
-      "net_gex": 5027
+      "price": 2158.44,
+      "net_gex": 994
     },
     {
       "rank": 2,
-      "price": 2132.35,
-      "net_gex": 991
+      "price": 2728.18,
+      "net_gex": 906
     },
     {
       "rank": 3,
-      "price": 1677.74,
-      "net_gex": 836
+      "price": 1698.26,
+      "net_gex": 838
     },
     {
       "rank": 4,
-      "price": 2056.58,
-      "net_gex": 808
-    },
-    {
-      "rank": 5,
-      "price": 2608.61,
-      "net_gex": 170
+      "price": 2081.74,
+      "net_gex": 811
     }
   ],
   "top_next": [],
   "top_all": [
     {
       "rank": 1,
-      "price": 2110.7,
-      "net_gex": 5027
+      "price": 2158.44,
+      "net_gex": 994
     },
     {
       "rank": 2,
-      "price": 2132.35,
-      "net_gex": 991
+      "price": 2728.18,
+      "net_gex": 906
     },
     {
       "rank": 3,
-      "price": 1677.74,
-      "net_gex": 836
+      "price": 1698.26,
+      "net_gex": 838
     },
     {
       "rank": 4,
-      "price": 2056.58,
-      "net_gex": 808
-    },
-    {
-      "rank": 5,
-      "price": 2608.61,
-      "net_gex": 170
+      "price": 2081.74,
+      "net_gex": 811
     }
   ],
   "sources": [
